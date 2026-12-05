@@ -1,0 +1,5 @@
+{
+  "tooltip.extrastorage.baseSpeed": "基本速度: %s倍",
+  "tooltip.extrastorage.holdShift": "Shiftを長押しで詳細表示",
+  "tooltip.extrastorage.slotCrafting": "パターンスロット数: %s"
+}

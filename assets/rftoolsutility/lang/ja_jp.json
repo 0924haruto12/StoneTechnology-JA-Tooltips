@@ -1,0 +1,18 @@
+{
+  "message.rftoolsutility.screen_link.info": "スクリーン: ",
+  "message.rftoolsutility.button_module.info": "チャンネル: ",
+  "message.rftoolsutility.text_module.info": "テキスト: ",
+  "message.rftoolsutility.counter_module.info": "カウンター: ",
+  "message.rftoolsutility.counterplus_module.info": "カウンター: ",
+  "message.rftoolsutility.energy_module.info": "監視対象: ",
+  "message.rftoolsutility.energyplus_module.info": "監視対象: ",
+  "message.rftoolsutility.fluid_module.info": "監視対象: ",
+  "message.rftoolsutility.fluidplus_module.info": "監視対象: ",
+  "message.rftoolsutility.inventory_module.info": "監視対象: ",
+  "message.rftoolsutility.inventoryplus_module.info": "監視対象: ",
+  "message.rftoolsutility.elevator_button_module.info": "エレベーター: ",
+  "message.rftoolsutility.machineinformation_module.info": "監視対象: ",
+  "message.rftoolsutility.redstone_module.info": "監視対象: ",
+  "message.rftoolsutility.matter_receiver.info": "名前: ",
+  "message.rftoolsutility.matter_transmitter.info": "名前: "
+}

@@ -1,0 +1,22 @@
+{
+  "botanypots.tooltip.growth_progress": "成長度: %d%%",
+  "botanypots.tooltip.growth_time": "成長時間: %s",
+  "botanypots.tooltip.crop": "作物: %s",
+  "botanypots.tooltip.soil": "土壌: %s",
+  "botanypots.tooltip.crop.id": "作物ID: %s",
+  "botanypots.tooltip.crop.ticks": "作物成長ティック: %s",
+  "botanypots.tooltip.crop.categories": "作物の対応土壌カテゴリ: %s",
+  "botanypots.tooltip.soil.id": "土壌ID: %s",
+  "botanypots.tooltip.soil.modifier": "土壌の成長補正: %s",
+  "botanypots.tooltip.soil.categories": "土壌カテゴリ: %s",
+  "botanypots.tooltip.pot.totalticks": "総ティック数: %d",
+  "botanypots.tooltip.pot.growticks": "成長ティック数: %d",
+  "botanypots.tooltip.pot.normal": "さまざまな植物を育てられる小さな植木鉢。",
+  "botanypots.tooltip.pot.hopper": "さまざまな植物を育てられる小さな植木鉢。作物を自動収穫し、下のインベントリに搬出できる。",
+  "botanypots.tooltip.advanced.seed_item": "ボタニーポットの種",
+  "botanypots.tooltip.jei.growthrate": "成長速度: %d (%s)",
+  "botanypots.tooltip.jei.growthmodifier": "成長補正: %d (%s)",
+  "botanypots.tooltip.jei.dropchance": "確率: %d%%",
+  "botanypots.tooltip.jei.rolls": "試行回数: %d",
+  "botanypots.tooltip.jei.rollrange": "試行回数: %d - %d"
+}

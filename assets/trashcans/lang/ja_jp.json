@@ -1,0 +1,6 @@
+{
+  "trashcans.item_trash_can.info": "アイテムを破棄します。最大9種類のアイテムフィルター付き",
+  "trashcans.energy_trash_can.info": "エネルギーを破棄します。エネルギー転送レートの上限設定も可能",
+  "trashcans.ultimate_trash_can.info": "アイテム、液体、エネルギーをすべて破棄します",
+  "trashcans.liquid_trash_can.info": "液体や気体を破棄します。最大9種類の液体フィルター付き"
+}

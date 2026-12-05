@@ -1,0 +1,5 @@
+{
+  "itemcollectors.basic_collector.info": "周囲の範囲内にあるアイテムを回収できます",
+  "itemcollectors.basic_collector.info.range": "範囲: %sブロック",
+  "itemcollectors.advanced_collector.info": "周囲の範囲内にあるアイテムを回収でき、フィルター設定が可能です"
+}

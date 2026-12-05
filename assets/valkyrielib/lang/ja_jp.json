@@ -1,0 +1,9 @@
+{
+  "label.valkyrielib.button.info": "情報",
+  "item.valkyrielib.info_tablet": "情報タブレット",
+  "valkyrielib.button.tooltip.rate_config": "入出力レートを設定",
+  "valkyrielib.button.tooltip.set_rate_zero": "レートを0にする",
+  "valkyrielib.button.tooltip.decrease_rate": "レートを下げる",
+  "valkyrielib.button.tooltip.increase_rate": "レートを上げる",
+  "valkyrielib.button.tooltip.set_rate_max": "レートを最大にする"
+}

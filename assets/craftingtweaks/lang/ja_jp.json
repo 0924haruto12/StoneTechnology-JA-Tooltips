@@ -1,0 +1,8 @@
+{
+  "tooltip.craftingtweaks.rotate": "グリッドを回転",
+  "tooltip.craftingtweaks.balance": "グリッドを均等化",
+  "tooltip.craftingtweaks.spread": "グリッドに分散",
+  "tooltip.craftingtweaks.clear": "グリッドをクリア",
+  "tooltip.craftingtweaks.forceClear": "グリッドを強制クリア",
+  "tooltip.craftingtweaks.forceClearInfo": "必要に応じてアイテムをドロップ"
+}

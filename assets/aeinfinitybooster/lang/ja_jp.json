@@ -1,0 +1,8 @@
+{
+  "item.aeinfinitybooster.dimension_card.tooltip": "チャンクローディング機能は提供しません。",
+  "item.aeinfinitybooster.dimension_card.tooltip.chunk_loading": "アクセスポイントのチャンクを常時読み込みます。",
+  "aeinfinitybooster.configuration.general.tooltip": "AE Infinity Booster の一般設定",
+  "aeinfinitybooster.configuration.dimensionCardDrain.tooltip": "ディメンションカードが1 tickあたりに消費する電力",
+  "aeinfinitybooster.configuration.infinityCardDrain.tooltip": "インフィニティカードが1 tickあたりに消費する電力",
+  "aeinfinitybooster.configuration.chunkLoadingEnabled.tooltip": "ディメンションカードまたはインフィニティカード挿入中、ワイヤレスアクセスポイントのチャンクを読み込み続ける"
+}

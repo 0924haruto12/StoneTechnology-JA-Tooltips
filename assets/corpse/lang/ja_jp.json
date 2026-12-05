@@ -1,0 +1,5 @@
+{
+  "tooltip.corpse.teleport": "テレポート",
+  "tooltip.corpse.death_date": "死亡日時: %s",
+  "tooltip.corpse.item_count": "%sスタックを所持"
+}

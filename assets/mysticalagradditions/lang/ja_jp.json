@@ -1,0 +1,10 @@
+{
+  "tooltip.mysticalagradditions.drop_chance": "ドロップ率 %s",
+  "tooltip.mysticalagradditions.gives_buffs": "付与されるバフ:",
+  "tooltip.mysticalagradditions.buff_line": " - %s (%s)",
+  "jei.desc.mysticalagradditions.withering_soul": "ウィザーを倒すとドロップする。",
+  "jei.desc.mysticalagradditions.dragon_scale": "エンダードラゴンを倒すとドロップする。",
+  "book.mysticalagriculture.category.agradditions.description": "このセクションではMystical Agradditionsで追加されたコンテンツについて解説します。",
+  "modifier.mysticalagradditions.prosperous.description": "ツールや武器でプロスペリティの欠片をドロップする確率が付与される。",
+  "modifier.mysticalagradditions.soul_siphoner.description": "武器がソウリウムの短剣のようにMobの魂を吸収できるようになる。"
+}

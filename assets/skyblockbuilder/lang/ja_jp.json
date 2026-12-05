@@ -1,0 +1,7 @@
+{
+  "skyblockbuilder.item.structure_saver.info.tooltip": "ブロックをShift+右クリックで角を設定",
+  "skyblockbuilder.item.structure_saver.save.tooltip": "右クリックでスケマティックを保存",
+  "skyblockbuilder.item.structure_saver.position.tooltip": "座標 %s: x %s, y %s, z %s",
+  "skyblockbuilder.screen.button.delete.tooltip": "座標を破棄",
+  "skyblockbuilder.screen.button.open_folder.tooltip": "フォルダを開く"
+}

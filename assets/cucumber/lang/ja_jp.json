@@ -1,0 +1,14 @@
+{
+  "tooltip.cucumber.hold_shift_for_info": "§e§oShift§r§7長押しで詳細を表示",
+  "tooltip.cucumber.uses_left": "残り使用回数: %s",
+  "tooltip.cucumber.one_use_left": "残り使用回数: 1",
+  "tooltip.cucumber.unlimited_uses": "使用回数無制限",
+  "tooltip.cucumber.hold_ctrl_for_tags": "Ctrl長押しでタグを表示",
+  "tooltip.cucumber.hold_alt_for_nbt": "Alt長押しでNBTを表示",
+  "tooltip.cucumber.block_tags": "ブロックタグ:",
+  "tooltip.cucumber.item_tags": "アイテムタグ:",
+  "tooltip.cucumber.not_yet_implemented": "未実装",
+  "tooltip.cucumber.close": "閉じる",
+  "tooltip.cucumber.back": "戻る",
+  "tooltip.cucumber.forward": "進む"
+}

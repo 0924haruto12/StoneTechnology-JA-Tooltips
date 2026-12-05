@@ -1,0 +1,21 @@
+{
+  "chisel.mode.column.desc": "縦3x1のブロックを彫刻します。",
+  "chisel.mode.contiguous.desc": "同種のブロックを全方向に最大10ブロックまで一括彫刻します。",
+  "chisel.mode.contiguous_2d.desc": "同種のブロックを現在の面に沿って最大10ブロックまで一括彫刻します。",
+  "chisel.mode.panel.desc": "3x3の平面ブロックを彫刻します。",
+  "chisel.mode.row.desc": "横1x3のブロックを彫刻します。",
+  "chisel.mode.single.desc": "ブロックを1つだけ彫刻します。",
+  "jei.chisel.desc.chisel.diamond": "ダイヤモンドのノミは中位ティアのノミです。高い耐久力を持ち、一度に最大3x3（9個）のブロックを彫刻できます！",
+  "jei.chisel.desc.chisel.generic": "ノミは様々なブロックのバリエーションを作成するのに使います。右クリックでGUIを開いて使うか、ワールド内のブロックを左クリックして使います。GUI内で対象ブロックを指定しておくと、ワールド内で使用した際にその種類のみへ変換されます。",
+  "jei.chisel.desc.chisel.hitech": "iChiselは彫刻技術の最新革命です！スタックを移動する必要はなく、変換元（インベントリ内）と変換先（選択スロット）をクリックし、左側のボタンを押すだけで彫刻できます。SHIFTを押しながら行うと同じ種類の全スタックを一括変換できます。左上のプレビュー画面ではワールド内での見た目を確認できます。さらにiChiselならワールド内で9000ブロック以上も彫刻可能！連続・平面連続モードで同種ブロックのエリアを一気に変換できます。",
+  "jei.chisel.desc.chisel.iron": "鉄のノミは最も基本的なノミです。耐久力は低く、ワールド内で一度に1ブロックずつしか彫刻できません。",
+  "tooltip.chisel.blockname": "%1$s (%2$s)",
+  "tooltip.chisel.gui": "%s右クリック%s でGUIを開く",
+  "tooltip.chisel.lc1": "%s左クリック%s でワールド内のブロックを彫刻",
+  "tooltip.chisel.lc2": "インベントリに置いたままにして %sブロックを対象指定%s",
+  "tooltip.chisel.modes": "複数の彫刻モードを搭載。",
+  "tooltip.chisel.modes.selected": "選択中のモード: %s",
+  "variant.chisel.circularct.desc.1": "CTM対応",
+  "variant.chisel.machine.desc.1": "古の遺物、その名は",
+  "variant.chisel.machine.desc.2": "1.2.5の地より"
+}

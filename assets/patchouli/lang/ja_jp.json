@@ -1,0 +1,14 @@
+{
+  "patchouli.gui.lexicon.landing_info": "(プレースホルダーの導入文です。本のJSONファイルで独自に定義してください！)",
+  "patchouli.gui.lexicon.progress_tooltip": "%d/%d 解放済み",
+  "patchouli.gui.lexicon.progress_tooltip.secret1": "＋シークレット 1件",
+  "patchouli.gui.lexicon.progress_tooltip.secret": "＋シークレット %d件",
+  "patchouli.gui.lexicon.progress_tooltip.info": "進捗を達成してさらに解放しましょう！",
+  "patchouli.gui.lexicon.editor.info": "Patchouliの本の項目を編集するエディターです。開発や翻訳用途を想定しており、通常のプレイでは使用しません。$(br2)使用可能な制御コードについては $(l:https://github.com/Vazkii/Patchouli/wiki/Text-Formatting-101)Patchouli Wiki$() を参照してください。",
+  "patchouli.gui.lexicon.index.info": "この本で利用可能なすべての章の索引です。$(br2)索引や各カテゴリで文字を入力するだけで検索でき、検索バーが表示されます。",
+  "patchouli.gui.lexicon.history.info": "最近閲覧した章の履歴を表示します。$(br2)本を読み進めると自動的に追加・削除されます。長く参照したい章はブックマークしておくことができます。$(br2)$(o)ヒント: 章ボタンをShiftクリックしてみてください！$()",
+  "patchouli.gui.lexicon.toast.info": "新しい章が解放されました",
+  "patchouli.gui.lexicon.button.back.info": "Shiftクリックでホームへ戻る",
+  "patchouli.gui.lexicon.button.editor.info": "(Shiftクリックで再読み込み)",
+  "patchouli.gui.lexicon.button.visualize.info": "(もう一度クリックでクリア)"
+}

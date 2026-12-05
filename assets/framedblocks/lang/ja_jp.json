@@ -1,0 +1,10 @@
+{
+  "desc.framed_blocks:blueprint_block": "格納ブロック: %s",
+  "desc.framed_blocks:blueprint_camo": "偽装ブロック: %s",
+  "desc.framed_blocks:blueprint_cant_copy": "このブロックは現在コピーできません！",
+  "desc.framed_blocks:blueprint_illuminated": "発光: %s",
+  "desc.framed_blocks:blueprint_illuminated_false": "なし",
+  "desc.framed_blocks:blueprint_illuminated_true": "あり",
+  "desc.framed_blocks:blueprint_invalid": "無効",
+  "desc.framed_blocks:blueprint_none": "なし"
+}

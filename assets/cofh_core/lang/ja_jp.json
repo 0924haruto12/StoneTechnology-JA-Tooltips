@@ -1,0 +1,5 @@
+{
+  "info.cofh.crossbow_loaded": "装填元:",
+  "info.cofh.key_not_bound": "キー設定: CoFH - '%s' が未設定です。",
+  "info.cofh.mode_toggle": "'%s' キーでモードを切り替えます。"
+}

@@ -1,0 +1,11 @@
+{
+  "tooltip.compactmachines.machine_id": "マシンID: %s",
+  "tooltip.compactmachines.owner": "所有者: %s",
+  "tooltip.compactmachines.unknown_player": "不明なプレイヤー",
+  "tooltip.compactmachines.machine.size": "サイズ: %1$sx%1$sx%1$s",
+  "tooltip.compactmachines.hold_shift.hint": "Shift長押しで詳細を表示。",
+  "tooltip.compactmachines.psd.hint": "ゲーム内ガイドとして、またCompact Machinesに入るために使用します。",
+  "tooltip.compactmachines.solid_wall.hint": "警告！クリエイティブ以外のプレイヤーには破壊できません！",
+  "tooltip.compactmachines.machine.hint": "%1$s は %2$s の空間を提供します。",
+  "tooltip.compactmachines.tunnel_type": "タイプID: %1$s"
+}

@@ -1,0 +1,18 @@
+{
+  "item.itemfilters.always_true.description": "すべてのアイテムに一致",
+  "item.itemfilters.always_false.description": "どのアイテムにも一致しない",
+  "item.itemfilters.or.description": "いずれかのフィルターに一致",
+  "item.itemfilters.and.description": "すべてのフィルターに一致",
+  "item.itemfilters.not.description": "フィルターを反転",
+  "item.itemfilters.xor.description": "2つのフィルターのうち一方のみに一致",
+  "item.itemfilters.tag.description": "'minecraft:wool' や 'forge:cobblestone' のようなタグ名",
+  "item.itemfilters.item_group.description": "アイテムグループ / クリエイティブタブIDを使用",
+  "item.itemfilters.mod.description": "Mod IDを使用",
+  "item.itemfilters.id_regex.description": "正規表現でアイテムIDを判定",
+  "item.itemfilters.damage.description": "アイテムのダメージ値を判定",
+  "item.itemfilters.block.description": "アイテムがブロックかどうかを判定",
+  "item.itemfilters.max_count.description": "アイテムの最大スタック数を判定",
+  "item.itemfilters.strong_nbt.description": "NBT全体が完全に一致する場合に一致",
+  "item.itemfilters.weak_nbt.description": "指定した一部のNBTが含まれている場合に一致",
+  "item.itemfilters.custom.description": "動作させるにはModまたはスクリプト（通常はKubeJS）が必要"
+}

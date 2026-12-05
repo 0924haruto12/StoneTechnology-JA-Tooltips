@@ -1,0 +1,12 @@
+{
+  "constructionwand.tooltip.blocks": "最大 %d ブロック",
+  "constructionwand.tooltip.shift": "[SHIFT] を押す",
+  "constructionwand.tooltip.cores": "ワンドコア:",
+  "constructionwand.tooltip.core_tip": "クラフトグリッドでワンドとコアを組み合わせる",
+  "constructionwand.description.wand": "%1$s は建築物の手前側に最大 %2$d 個のブロックを設置でき、耐久は %3$s です。\n\n%5$s を押しながらスクロールすると設置制限（水平、垂直、南北、東西、制限なし）を切り替えられます。\n\n%6$s§9+右クリック§0 でオプション画面を開きます。\n\n§5§n元に戻す§0§r\nブロックを見ながら §9スニーク+§0%4$s を押し続けると、直前に設置したブロックが緑枠で表示されます。そのいずれかを §9スニーク+§0%4$s§9+右クリック§0 すると操作を取り消し、消費したアイテムがすべて戻ります。破壊コアを使った場合はブロックが復元されます。\n\n§5§nコンテナ対応§0§r\nシュルカーボックス、バンドル、他Modの各種コンテナから建築用ブロックを供給できます。\n\n§5§nオフハンド優先§0§r\nオフハンドにブロックを持っていると、見ているブロックの代わりにそちらを設置します。",
+  "constructionwand.description.durability.limited": "%d ブロック分",
+  "constructionwand.description.durability.unlimited": "無制限",
+  "constructionwand.description.core": "§5§n装着方法§0§r\nクラフトグリッドで新しいコアとワンドを組み合わせると装着できます。コアを切り替えるには、%s を押しながらワンドで空中を左クリックするか、オプション画面を使用します。",
+  "constructionwand.description.core_angel": "エンジェルコアは、見ているブロック（またはブロックの列）の反対側にブロックを設置します。最大距離はワンドのティアに依存します。空中を右クリックすると空中にブロックを設置できます（設置したいブロックをオフハンドに持つ必要があります）。",
+  "constructionwand.description.core_destruction": "破壊コアは、見ている側のブロック（タイルエンティティを除く）を破壊します。最大数はワンドのティアに依存します。破壊されたブロックは奈落へ消滅しますが、間違えた場合は「元に戻す」機能で復元できます。"
+}

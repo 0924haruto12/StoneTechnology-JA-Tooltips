@@ -1,0 +1,6 @@
+{
+  "block.torchmaster.megatorch.tooltip": "松明の周囲の広い範囲で敵対モンスターの自然スポーンを防ぎます",
+  "block.torchmaster.dreadlamp.tooltip": "ランプの周囲の広い範囲でイカ・コウモリ・ヤマネコなどの友好動物の自然スポーンを防ぎます",
+  "block.torchmaster.feral_flare_lantern.tooltip": "見えない光源を配置します",
+  "item.torchmaster.frozen_pearl.tooltip": "Feral Flare Lanternが配置した残留光源を消去します"
+}

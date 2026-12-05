@@ -1,0 +1,12 @@
+{
+  "quark.misc.ancient_tome_tooltip": "+I %s (最大 %s)",
+  "item.quark.music_disc_endermosh.desc": "Kain Vinosec - Endermosh",
+  "item.quark.music_disc_drips.desc": "水滴の音",
+  "item.quark.music_disc_ocean.desc": "海の波音",
+  "item.quark.music_disc_rain.desc": "雨の気配",
+  "item.quark.music_disc_wind.desc": "激しい風",
+  "item.quark.music_disc_fire.desc": "心地よい熾火",
+  "item.quark.music_disc_clock.desc": "チクタク",
+  "item.quark.music_disc_crickets.desc": "コオロギの鳴き声",
+  "item.quark.music_disc_chatter.desc": "賑わう会場"
+}

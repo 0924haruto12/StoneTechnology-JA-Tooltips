@@ -1,0 +1,5 @@
+{
+  "tooltip.refinedstoragerequestify:requester.missing": "材料が不足しています",
+  "block.rsrequestify.crafting_emitter.tooltip": "フィルター内のアイテム・液体がクラフト中の間、レッドストーン信号を出力します。",
+  "block.rsrequestify.requester.tooltip": "フィルターで指定したアイテム・液体の在庫を指定数に維持します。"
+}

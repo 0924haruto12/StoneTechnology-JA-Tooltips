@@ -1,0 +1,19 @@
+{
+  "info.powah.unlimited": "無限のパワー！！！",
+  "info.powah.wrench.mode.rotate": "モード: %s回転",
+  "info.powah.wrench.mode.link": "モード: %sリンク",
+  "info.powah.charging.speed": "充電速度: %s FE/t",
+  "info.powah.channel": "チャンネル: %s",
+  "info.powah.new.energy": "変更後エネルギー: %s FE",
+  "info.powah.shift.to.apply": "[Shift + クリック] で適用",
+  "info.powah.new.capacity": "変更後容量: %s FE",
+  "info.powah.click.to.bind": "右クリックでバインド",
+  "info.powah.solid.coolant": "固体冷却剤",
+  "info.powah.redstone": "レッドストーン",
+  "info.powah.carbon": "炭素",
+  "info.powah.production": "発電量",
+  "info.powah.fuel.consumption": "燃料消費量",
+  "info.powah.generation.factor": "発電係数",
+  "info.powah.gen.mode": "自動モード",
+  "info.powah.gen.mode.desc": "蓄電量が満タンになるとリアクターを停止し、\nエネルギーが70%未満になると再開します。"
+}

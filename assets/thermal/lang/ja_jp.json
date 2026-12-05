@@ -1,0 +1,12 @@
+{
+  "item.thermal.machine_null_augment.desc": "余剰な副産物アイテム出力を破棄する。",
+  "item.thermal.machine_output_augment.desc": "副産物アイテムの出力生産量を増加させる。",
+  "item.thermal.potion_amplifier_augment.desc": "適用されるポーション効果のレベルを上昇させる。",
+  "item.thermal.potion_duration_augment.desc": "適用されるポーション効果の持続時間を延長する。",
+  "info.thermal.item_buffer.0": "アイテムの数量と流れを制御します。",
+  "info.thermal.item_buffer.1": "左のグリッドで対象アイテムと数量を設定します。",
+  "info.thermal.item_buffer.2": "ラッチI/Oでは、すべてのアイテムが揃うまで搬出が許可されません。",
+  "info.thermal.item_buffer.3": "アイテムの比率を一定に保つのに非常に便利です。",
+  "info.thermal.item_buffer.mode.0": "I/O: 通常",
+  "info.thermal.item_buffer.mode.1": "I/O: ラッチ"
+}

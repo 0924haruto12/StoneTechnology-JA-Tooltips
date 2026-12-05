@@ -1,0 +1,10 @@
+{
+  "entangled.entangled_block.info.ranged_same_dimension": "同じディメンション内の最大 %d ブロック先までのブロックとバインド可能",
+  "entangled.entangled_block.info.infinite_same_dimension": "同じディメンション内のブロックとバインド可能",
+  "entangled.entangled_block.info.ranged_other_dimension": "最大 %d ブロック先、または他ディメンションのブロックとバインド可能",
+  "entangled.entangled_block.info.infinite_other_dimension": "他のブロックとバインド可能",
+  "entangled.entangled_block.info.bound": "%5$s の (%2$d, %3$d, %4$d) にある %1$s とバインド済み",
+  "entangled.entangled_binder.info": "エンタングルドブロックを他のブロックにバインドできます",
+  "entangled.entangled_binder.info.target.unknown": "%4$s の (%1$d, %2$d, %3$d) にあるブロックとリンク済み",
+  "entangled.entangled_binder.info.target.known": "%5$s の (%2$d, %3$d, %4$d) にある %1$s とリンク済み"
+}
